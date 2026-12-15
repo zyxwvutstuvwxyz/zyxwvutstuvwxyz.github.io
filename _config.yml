@@ -1,3 +1,3 @@
-remote_theme: broccolini/athena
-plugins:
-- jekyll-remote-theme
+theme: jekyll-athena
+# plugins:
+# - jekyll-remote-theme
