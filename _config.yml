@@ -1,0 +1,3 @@
+remote_theme: broccolini/swiss
+plugins:
+- jekyll-remote-theme
