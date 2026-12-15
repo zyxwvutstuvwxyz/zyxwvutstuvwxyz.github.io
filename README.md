@@ -1,1 +1,3 @@
-# zyxwvutstuvwxyz.github.io
+---
+layout: blog
+---
